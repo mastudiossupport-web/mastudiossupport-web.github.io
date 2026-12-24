@@ -1,0 +1,7 @@
+body{margin:0;background:#1b140c;color:#f1e9dc;font:17px/1.6 -apple-system,system-ui,sans-serif}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;padding:14px 20px;border-bottom:1px solid #7a520f}
+nav a{padding:6px 0}
+main{max-width:680px;margin:0 auto;padding:12px 20px 64px;overflow-wrap:break-word}
+h1{color:#ffd27a;font-size:1.8em;line-height:1.2;hyphens:auto}
+h2{color:#ffd27a;font-size:1.2em;margin-top:2em}
+a{color:#ffd27a}
